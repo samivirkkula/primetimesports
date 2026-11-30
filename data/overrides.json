@@ -12,5 +12,18 @@
     "free": false,
     "language": "fi",
     "url": "https://www.disneyplus.com/"
+  },
+  {
+    "sport": "nhl",
+    "series": "NHL",
+    "title": "Ottawa Senators - Nashville Predators",
+    "session": "Runkosarja",
+    "start": "2026-11-30T18:00:00Z",
+    "end": "2026-11-30T21:15:00Z",
+    "service": "Disney+",
+    "channel": null,
+    "free": false,
+    "language": "en",
+    "url": "https://www.disneyplus.com/"
   }
 ]
